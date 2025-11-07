@@ -1,0 +1,859 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Corrupción: Un Problema Global</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* Estilos generales */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f5f5;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        /* Fondo con imagen grupal */
+        .background-container {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: -1;
+            overflow: hidden;
+        }
+        
+        .background-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            opacity: 0.3;
+            filter: grayscale(30%);
+        }
+        
+        /* Contenido principal */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: rgba(255, 255, 255, 0.92);
+            border-radius: 15px;
+            box-shadow: 0 0 25px rgba(0, 0, 0, 0.15);
+            margin-top: 20px;
+            margin-bottom: 20px;
+        }
+        
+        /* Estilos para el encabezado */
+        header {
+            text-align: center;
+            padding: 25px 0;
+            border-bottom: 3px solid #e74c3c;
+            margin-bottom: 30px;
+            background: linear-gradient(135deg, #2c3e50, #4a6491);
+            color: white;
+            border-radius: 10px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        header::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M0,0 L100,0 L100,100 Z" fill="rgba(255,255,255,0.1)"/></svg>');
+            background-size: cover;
+        }
+        
+        h1 {
+            font-size: 48px;
+            color: white;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            font-family: 'Georgia', serif;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+            letter-spacing: 1.5px;
+        }
+        
+        .subtitle {
+            font-size: 20px;
+            color: #ecf0f1;
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+        
+        /* Marquee personalizado */
+        .marquee-container {
+            background: linear-gradient(90deg, #c0392b, #e74c3c, #c0392b);
+            color: white;
+            padding: 12px;
+            margin: 25px 0;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .marquee {
+            white-space: nowrap;
+            animation: marquee 25s linear infinite;
+            font-size: 20px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+        }
+        
+        .marquee i {
+            margin: 0 15px;
+            font-size: 24px;
+        }
+        
+        @keyframes marquee {
+            0% { transform: translateX(100%); }
+            100% { transform: translateX(-100%); }
+        }
+        
+        /* Secciones de contenido */
+        section {
+            margin-bottom: 45px;
+            padding: 25px;
+            border-radius: 12px;
+            background-color: rgba(255, 255, 255, 0.85);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+        }
+        
+        h2 {
+            font-size: 32px;
+            color: #2980b9;
+            margin-bottom: 20px;
+            font-family: 'Verdana', sans-serif;
+            border-bottom: 3px solid #3498db;
+            padding-bottom: 8px;
+            display: flex;
+            align-items: center;
+        }
+        
+        h2 i {
+            margin-right: 12px;
+            font-size: 28px;
+        }
+        
+        h3 {
+            font-size: 24px;
+            color: #16a085;
+            margin: 18px 0;
+            font-family: 'Trebuchet MS', sans-serif;
+            display: flex;
+            align-items: center;
+        }
+        
+        h3 i {
+            margin-right: 10px;
+            font-size: 20px;
+        }
+        
+        p {
+            font-size: 17px;
+            margin-bottom: 18px;
+            color: #2c3e50;
+            line-height: 1.8;
+            text-align: justify;
+        }
+        
+        .highlight {
+            font-size: 19px;
+            color: #e74c3c;
+            font-weight: bold;
+            font-style: italic;
+            background-color: rgba(231, 76, 60, 0.1);
+            padding: 12px 20px;
+            border-left: 5px solid #e74c3c;
+            border-radius: 0 8px 8px 0;
+            margin: 20px 0;
+        }
+        
+        /* Enlaces */
+        .links {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+            margin: 25px 0;
+        }
+        
+        .link-item {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            padding: 18px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            margin: 12px;
+            display: flex;
+            align-items: center;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+            flex: 1;
+            min-width: 250px;
+            justify-content: center;
+            text-align: center;
+        }
+        
+        .link-item i {
+            margin-right: 10px;
+            font-size: 20px;
+        }
+        
+        .link-item:hover {
+            background: linear-gradient(135deg, #2980b9, #3498db);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+        
+        /* Video */
+        .video-container {
+            position: relative;
+            width: 100%;
+            height: 0;
+            padding-bottom: 56.25%; /* Relación 16:9 */
+            margin: 25px 0;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+        }
+        
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+        
+        /* Carrusel de fotos */
+        .carousel-section {
+            background: linear-gradient(135deg, #f9f9f9, #eef2f7);
+        }
+        
+        .carousel {
+            position: relative;
+            max-width: 700px;
+            margin: 30px auto;
+            overflow: hidden;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+        }
+        
+        .carousel-inner {
+            display: flex;
+            transition: transform 0.6s ease;
+        }
+        
+        .carousel-item {
+            min-width: 100%;
+            position: relative;
+        }
+        
+        .carousel-item img {
+            width: 100%;
+            display: block;
+            height: 400px;
+            object-fit: cover;
+        }
+        
+        .carousel-caption {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 100%;
+            background: linear-gradient(transparent, rgba(0,0,0,0.7));
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .carousel-control {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: rgba(255, 255, 255, 0.8);
+            color: #2c3e50;
+            border: none;
+            padding: 12px 16px;
+            cursor: pointer;
+            font-size: 22px;
+            border-radius: 50%;
+            width: 50px;
+            height: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+        }
+        
+        .carousel-control:hover {
+            background-color: white;
+            transform: translateY(-50%) scale(1.1);
+        }
+        
+        .carousel-control.prev {
+            left: 15px;
+        }
+        
+        .carousel-control.next {
+            right: 15px;
+        }
+        
+        .carousel-indicators {
+            display: flex;
+            justify-content: center;
+            margin-top: 15px;
+        }
+        
+        .indicator {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: #bdc3c7;
+            margin: 0 5px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+        }
+        
+        .indicator.active {
+            background-color: #3498db;
+        }
+        
+        /* Sección de contacto y comentarios */
+        .contact-section {
+            background: linear-gradient(135deg, #ecf0f1, #dfe6e9);
+            padding: 30px;
+            border-radius: 12px;
+        }
+        
+        .whatsapp-btn {
+            display: inline-flex;
+            align-items: center;
+            background: linear-gradient(135deg, #25D366, #128C7E);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 20px 0;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+            font-size: 18px;
+        }
+        
+        .whatsapp-btn i {
+            margin-right: 10px;
+            font-size: 24px;
+        }
+        
+        .whatsapp-btn:hover {
+            background: linear-gradient(135deg, #128C7E, #25D366);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+        }
+        
+        .comments-section {
+            margin-top: 35px;
+        }
+        
+        .comment-form {
+            margin-bottom: 25px;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        .form-group {
+            margin-bottom: 20px;
+        }
+        
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #2c3e50;
+            font-size: 16px;
+        }
+        
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            font-size: 16px;
+            transition: border 0.3s, box-shadow 0.3s;
+        }
+        
+        .form-group input:focus,
+        .form-group textarea:focus {
+            border-color: #3498db;
+            box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+            outline: none;
+        }
+        
+        .form-group textarea {
+            height: 140px;
+            resize: vertical;
+        }
+        
+        .submit-btn {
+            background: linear-gradient(135deg, #e74c3c, #c0392b);
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 17px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100%;
+        }
+        
+        .submit-btn i {
+            margin-right: 10px;
+        }
+        
+        .submit-btn:hover {
+            background: linear-gradient(135deg, #c0392b, #e74c3c);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+        }
+        
+        .comment-list {
+            margin-top: 35px;
+        }
+        
+        .comment {
+            background-color: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            border-left: 5px solid #3498db;
+            transition: transform 0.3s;
+        }
+        
+        .comment:hover {
+            transform: translateX(5px);
+        }
+        
+        .comment-header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 12px;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 8px;
+        }
+        
+        .comment-author {
+            font-weight: bold;
+            color: #2980b9;
+            font-size: 17px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .comment-author i {
+            margin-right: 8px;
+            color: #3498db;
+        }
+        
+        .comment-date {
+            color: #7f8c8d;
+            font-size: 14px;
+            display: flex;
+            align-items: center;
+        }
+        
+        .comment-date i {
+            margin-right: 5px;
+        }
+        
+        .comment-text {
+            color: #2c3e50;
+            line-height: 1.6;
+        }
+        
+        /* Redes sociales */
+        .social-section {
+            text-align: center;
+            margin: 35px 0;
+            padding: 30px;
+            background: linear-gradient(135deg, #2c3e50, #34495e);
+            border-radius: 12px;
+            color: white;
+        }
+        
+        .tiktok-btn {
+            display: inline-flex;
+            align-items: center;
+            background: linear-gradient(135deg, #000000, #333333);
+            color: white;
+            padding: 15px 30px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            margin: 20px 0;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            font-size: 18px;
+        }
+        
+        .tiktok-btn i {
+            margin-right: 10px;
+            font-size: 24px;
+        }
+        
+        .tiktok-btn:hover {
+            background: linear-gradient(135deg, #333333, #000000);
+            transform: translateY(-3px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.25);
+        }
+        
+        /* Pie de página */
+        footer {
+            text-align: center;
+            padding: 25px;
+            margin-top: 45px;
+            border-top: 1px solid #ddd;
+            color: #7f8c8d;
+            font-size: 15px;
+            background: linear-gradient(135deg, #ecf0f1, #dfe6e9);
+            border-radius: 0 0 12px 12px;
+        }
+        
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin: 15px 0;
+        }
+        
+        .footer-link {
+            color: #3498db;
+            margin: 0 15px;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-link:hover {
+            color: #2980b9;
+            text-decoration: underline;
+        }
+        
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 36px;
+            }
+            
+            h2 {
+                font-size: 28px;
+            }
+            
+            .link-item {
+                min-width: 100%;
+            }
+            
+            .carousel-item img {
+                height: 300px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Fondo con imagen grupal -->
+    <div class="background-container">
+        <img src="1.jpg" alt="Fondo grupal">
+    </div>
+    
+    <div class="container">
+        <header>
+            <h1><i class="fas fa-balance-scale"></i> La Corrupción: Un Problema Global</h1>
+            <p class="subtitle"><center>Conociendo, denunciando y combatiendo la corrupción<center></p>
+            <div class="marquee-container">
+                <div class="marquee">
+                    <i class="fas fa-exclamation-triangle"></i> ¡Conoce más sobre la corrupción y cómo combatirla! | La transparencia es fundamental para el desarrollo de nuestra sociedad | Reporta actos de corrupción <i class="fas fa-gavel"></i>
+                </div>
+            </div>
+        </header>
+        
+        <section>
+            <h2><i class="fas fa-question-circle"></i> ¿Qué es la Corrupción?</h2>
+            <p>La corrupción es el abuso del poder encomendado para beneficio privado. Incluye sobornos, nepotismo, malversación de fondos públicos y otras formas de enriquecimiento ilícito. Este fenómeno afecta a todos los países, debilitando las instituciones y minando la confianza ciudadana.</p>
+            <p class="highlight">La corrupción socava las instituciones democráticas, frena el desarrollo económico y contribuye a la inestabilidad gubernamental. Además, distorsiona los mercados, perjudica a los más vulnerables y fomenta la impunidad.</p>
+            
+            <h3><i class="fas fa-list-ul"></i> Tipos de Corrupción</h3>
+            <p>Existen diversas formas de corrupción, entre las que destacan:</p>
+            <ul>
+                <li><strong>Corrupción política:</strong> Cuando los funcionarios públicos utilizan su posición para obtener beneficios personales.</li>
+                <li><strong>Corrupción empresarial:</strong> Prácticas corruptas en el sector privado que afectan la competencia leal.</li>
+                <li><strong>Corrupción a pequeña escala:</strong> Sobornos y pagos informales en servicios públicos.</li>
+                <li><strong>Corrupción a gran escala:</strong> Desvío de grandes cantidades de recursos públicos.</li>
+            </ul>
+        </section>
+        
+        <section>
+            <h2><i class="fas fa-link"></i> Enlaces de Interés</h2>
+            <p>Para obtener más información sobre el tema de la corrupción y las iniciativas para combatirla, visita estas organizaciones reconocidas:</p>
+            <div class="links">
+                <a href="https://www.transparency.org/" class="link-item" target="_blank">
+                    <i class="fas fa-external-link-alt"></i> Transparency International
+                </a>
+                <a href="https://www.worldbank.org/en/topic/governance/brief/anti-corruption" class="link-item" target="_blank">
+                    <i class="fas fa-external-link-alt"></i> Banco Mundial - Anticorrupción
+                </a>
+            </div>
+        </section>
+        
+        <section>
+            <h2><i class="fas fa-play-circle"></i> Video Informativo</h2>
+            <p>Este video explica de manera clara y concisa qué es la corrupción, sus diferentes formas y cómo afecta a la sociedad en su conjunto:</p>
+            <div class="video-container">
+                <iframe width="560" height="315" src="https://www.youtube.com/embed/9XK0HDBAbuk?si=OaJfaffCEoT5EDPN" title="Video sobre corrupción" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </section>
+        
+        <section class="carousel-section">
+            <h2><i class="fas fa-images"></i> Galería Personal</h2>
+            
+            <div class="carousel">
+                <div class="carousel-inner">
+                    <div class="carousel-item">
+                        <img src="2.jpg" alt="Imagen 1">
+                        <div class="carousel-caption">
+                            
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="3.jpg" alt="Imagen 2">
+                        <div class="carousel-caption">
+                            
+                        </div>
+                    </div>
+                    <div class="carousel-item">
+                        <img src="4.jpg" alt="Imagen 3">
+                        <div class="carousel-caption">
+                           
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-control prev"><i class="fas fa-chevron-left"></i></button>
+                <button class="carousel-control next"><i class="fas fa-chevron-right"></i></button>
+                <div class="carousel-indicators">
+                    <div class="indicator active" data-index="0"></div>
+                    <div class="indicator" data-index="1"></div>
+                    <div class="indicator" data-index="2"></div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="contact-section">
+            <h2><i class="fas fa-envelope"></i> Contáctanos y Comenta</h2>
+            <p>Si tienes información sobre casos de corrupción, quieres contribuir a esta causa o simplemente deseas compartir tu opinión, contáctanos:</p>
+            
+            <a href="https://wa.me/50370647409?text=Hola,%20me%20interesa%20información%20sobre%20corrupción" class="whatsapp-btn" target="_blank">
+                <i class="fab fa-whatsapp"></i> Contactar por WhatsApp: +503 7064 7409
+            </a>
+            
+            <div class="comments-section">
+                <h3><i class="fas fa-comments"></i> Deja tu comentario</h3>
+                <div class="comment-form">
+                    <div class="form-group">
+                        <label for="name"><i class="fas fa-user"></i> Nombre:</label>
+                        <input type="text" id="name" placeholder="Tu nombre">
+                    </div>
+                    <div class="form-group">
+                        <label for="comment"><i class="fas fa-edit"></i> Comentario:</label>
+                        <textarea id="comment" placeholder="Escribe tu comentario aquí..."></textarea>
+                    </div>
+                    <button class="submit-btn" id="submit-comment">
+                        <i class="fas fa-paper-plane"></i> Publicar Comentario
+                    </button>
+                </div>
+                
+                <div class="comment-list" id="comment-list">
+                    <!-- Los comentarios se agregarán aquí dinámicamente -->
+                </div>
+            </div>
+        </section>
+        
+        <section class="social-section">
+            <h2><i class="fas fa-share-alt"></i> Comparte en Redes Sociales</h2>
+            <p>Ayúdanos a difundir esta información importante para crear conciencia sobre el problema de la corrupción:</p>
+            <a href="https://www.tiktok.com/@rcarpio5?_r=1&_t=ZM-91BZaeGaHN2" class="tiktok-btn" target="_blank">
+                <i class="fab fa-tiktok"></i> Sígueme en TikTok
+            </a>
+        </section>
+        
+        <footer>
+            <p>&copy; 2023 Página sobre Corrupción - Todos los derechos reservados</p>
+            <p>Esta página tiene fines educativos e informativos</p>
+            <div class="footer-links">
+                <a href="#" class="footer-link">Política de Privacidad</a>
+                <a href="#" class="footer-link">Términos de Uso</a>
+                <a href="#" class="footer-link">Contacto</a>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Funcionalidad del carrusel
+        document.addEventListener('DOMContentLoaded', function() {
+            const carouselInner = document.querySelector('.carousel-inner');
+            const carouselItems = document.querySelectorAll('.carousel-item');
+            const prevButton = document.querySelector('.carousel-control.prev');
+            const nextButton = document.querySelector('.carousel-control.next');
+            const indicators = document.querySelectorAll('.indicator');
+            let currentIndex = 0;
+            
+            function updateCarousel() {
+                carouselInner.style.transform = `translateX(-${currentIndex * 100}%)`;
+                
+                // Actualizar indicadores
+                indicators.forEach((indicator, index) => {
+                    if (index === currentIndex) {
+                        indicator.classList.add('active');
+                    } else {
+                        indicator.classList.remove('active');
+                    }
+                });
+            }
+            
+            prevButton.addEventListener('click', function() {
+                currentIndex = (currentIndex > 0) ? currentIndex - 1 : carouselItems.length - 1;
+                updateCarousel();
+            });
+            
+            nextButton.addEventListener('click', function() {
+                currentIndex = (currentIndex < carouselItems.length - 1) ? currentIndex + 1 : 0;
+                updateCarousel();
+            });
+            
+            // Agregar eventos a los indicadores
+            indicators.forEach((indicator, index) => {
+                indicator.addEventListener('click', function() {
+                    currentIndex = index;
+                    updateCarousel();
+                });
+            });
+            
+            // Cambio automático cada 5 segundos
+            setInterval(function() {
+                currentIndex = (currentIndex < carouselItems.length - 1) ? currentIndex + 1 : 0;
+                updateCarousel();
+            }, 5000);
+            
+            // Funcionalidad de comentarios
+            const commentForm = document.querySelector('.comment-form');
+            const commentList = document.getElementById('comment-list');
+            
+            commentForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const nameInput = document.getElementById('name');
+                const commentInput = document.getElementById('comment');
+                
+                if (nameInput.value.trim() === '' || commentInput.value.trim() === '') {
+                    alert('Por favor, completa todos los campos');
+                    return;
+                }
+                
+                // Crear nuevo comentario
+                const commentDiv = document.createElement('div');
+                commentDiv.className = 'comment';
+                
+                const commentHeader = document.createElement('div');
+                commentHeader.className = 'comment-header';
+                
+                const commentAuthor = document.createElement('div');
+                commentAuthor.className = 'comment-author';
+                commentAuthor.innerHTML = '<i class="fas fa-user"></i> ' + nameInput.value;
+                
+                const commentDate = document.createElement('div');
+                commentDate.className = 'comment-date';
+                commentDate.innerHTML = '<i class="far fa-clock"></i> ' + new Date().toLocaleDateString() + ' ' + new Date().toLocaleTimeString([], {hour: '2-digit', minute:'2-digit'});
+                
+                const commentText = document.createElement('div');
+                commentText.className = 'comment-text';
+                commentText.textContent = commentInput.value;
+                
+                commentHeader.appendChild(commentAuthor);
+                commentHeader.appendChild(commentDate);
+                commentDiv.appendChild(commentHeader);
+                commentDiv.appendChild(commentText);
+                
+                // Agregar el comentario a la lista
+                commentList.prepend(commentDiv);
+                
+                // Limpiar formulario
+                nameInput.value = '';
+                commentInput.value = '';
+                
+                // Mostrar mensaje de éxito
+                alert('¡Comentario publicado con éxito!');
+            });
+            
+            // Simular algunos comentarios existentes
+            const sampleComments = [
+                { name: 'Ana García', text: 'Muy buena información, es importante crear conciencia sobre este tema. Debemos educar a las nuevas generaciones sobre los efectos negativos de la corrupción.' },
+                { name: 'Carlos López', text: 'La corrupción afecta a todos los ciudadanos, debemos denunciarla siempre. Me gustaría saber más sobre cómo reportar casos de forma anónima.' },
+                { name: 'María Rodríguez', text: 'Excelente iniciativa. La transparencia es fundamental para el desarrollo de nuestro país. Compartiré esta página con mis contactos.' }
+            ];
+            
+            sampleComments.forEach(comment => {
+                const commentDiv = document.createElement('div');
+                commentDiv.className = 'comment';
+                
+                const commentHeader = document.createElement('div');
+                commentHeader.className = 'comment-header';
+                
+                const commentAuthor = document.createElement('div');
+                commentAuthor.className = 'comment-author';
+                commentAuthor.innerHTML = '<i class="fas fa-user"></i> ' + comment.name;
+                
+                const commentDate = document.createElement('div');
+                commentDate.className = 'comment-date';
+                commentDate.innerHTML = '<i class="far fa-clock"></i> ' + new Date().toLocaleDateString();
+                
+                const commentText = document.createElement('div');
+                commentText.className = 'comment-text';
+                commentText.textContent = comment.text;
+                
+                commentHeader.appendChild(commentAuthor);
+                commentHeader.appendChild(commentDate);
+                commentDiv.appendChild(commentHeader);
+                commentDiv.appendChild(commentText);
+                
+                commentList.appendChild(commentDiv);
+            });
+        });
+    </script>
+</body>
+</html>
